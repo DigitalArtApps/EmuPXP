@@ -1,0 +1,3 @@
+#ifndef HEADLESS_COMPARE_H
+#define HEADLESS_COMPARE_H
+#endif
